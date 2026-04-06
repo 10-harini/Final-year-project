@@ -1,4 +1,4 @@
-# 🤖 Nexus Desktop Assistant
+# 🤖 AURA Desktop Assistant
 
 AI-powered desktop controller with voice commands, file CRUD,
 volume/brightness control, web automation — in a full Electron window.
